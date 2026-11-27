@@ -1,0 +1,75 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile and non-sensitive browser preference metadata (proxy credentials are never stored in Firestore).",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the profile owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name from Google profile."
+        },
+        "email": {
+          "type": "string",
+          "description": "Verified account email address."
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Optional avatar URL."
+        },
+        "connectTimeoutSeconds": {
+          "type": "integer",
+          "description": "Proxy connection timeout in seconds (5 to 60)."
+        },
+        "remoteDnsEnabled": {
+          "type": "boolean",
+          "description": "Whether SOCKS5 resolves DNS remotely through proxy."
+        },
+        "httpsOnlyUpgrade": {
+          "type": "boolean",
+          "description": "Whether HTTP URLs are upgraded to HTTPS when possible."
+        },
+        "blockThirdPartyCookies": {
+          "type": "boolean",
+          "description": "Whether third-party browser cookies are blocked."
+        },
+        "searchEngine": {
+          "type": "string",
+          "enum": ["GOOGLE", "DUCKDUCKGO", "BING", "STARTPAGE"],
+          "description": "Preferred browser search engine."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "connectTimeoutSeconds",
+        "remoteDnsEnabled",
+        "httpsOnlyUpgrade",
+        "blockThirdPartyCookies",
+        "searchEngine",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Stores user profile and non-sensitive browser settings isolated per authenticated user."
+    }
+  }
+}

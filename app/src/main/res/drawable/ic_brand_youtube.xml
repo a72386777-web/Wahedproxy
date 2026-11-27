@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- YouTube signature red rounded play badge -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M43.2,14.4C42.73,12.63 41.34,11.24 39.57,10.77C36.37,9.9 24,9.9 24,9.9C24,9.9 11.63,9.9 8.43,10.77C6.66,11.24 5.27,12.63 4.8,14.4C3.93,17.6 3.93,24 3.93,24C3.93,24 3.93,30.4 4.8,33.6C5.27,35.37 6.66,36.76 8.43,37.23C11.63,38.1 24,38.1 24,38.1C24,38.1 36.37,38.1 39.57,37.23C41.34,36.76 42.73,35.37 43.2,33.6C44.07,30.4 44.07,24 44.07,24C44.07,24 44.07,17.6 43.2,14.4Z" />
+    <!-- Crisp white center play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,30.1V17.9L30.5,24L20,30.1Z" />
+</vector>

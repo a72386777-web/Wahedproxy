@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Top Red segment -->
+    <path
+        android:fillColor="#EA4335"
+        android:pathData="M24,4C15.9,4 8.95,8.82 5.8,15.75L14.95,31.6C13.68,29.36 13,26.76 13,24C13,17.92 17.92,13 24,13H40.9C37.45,7.59 31.15,4 24,4Z" />
+    <!-- Bottom-left Green segment -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M5.8,15.75C4.65,18.27 4,21.06 4,24C4,34.67 12.35,43.39 22.87,43.96L32.15,27.89C30.18,31.51 26.38,34 22,34C18.92,34 16.15,32.73 14.17,30.69L5.8,15.75Z" />
+    <!-- Right Yellow segment -->
+    <path
+        android:fillColor="#FBBC05"
+        android:pathData="M24,13C30.08,13 35,17.92 35,24C35,26.07 34.43,28 33.44,29.65L22.87,43.96C23.24,43.98 23.62,44 24,44C35.05,44 44,35.05 44,24C44,19.99 42.82,16.25 40.9,13H24Z" />
+    <!-- White inner ring -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,14.5A9.5,9.5 0 1,1 24,33.5A9.5,9.5 0 1,1 24,14.5Z" />
+    <!-- Blue center sphere -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M24,16.5A7.5,7.5 0 1,1 24,31.5A7.5,7.5 0 1,1 24,16.5Z" />
+</vector>

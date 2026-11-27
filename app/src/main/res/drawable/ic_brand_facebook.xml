@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Facebook official blue circle -->
+    <path
+        android:fillColor="#1877F2"
+        android:pathData="M24,4C12.95,4 4,12.95 4,24C4,33.98 11.31,42.26 20.87,43.76V29.78H15.79V24H20.87V19.6C20.87,14.58 23.86,11.81 28.43,11.81C30.62,11.81 32.91,12.2 32.91,12.2V17.13H30.39C27.9,17.13 27.13,18.67 27.13,20.26V24H32.68L31.79,29.78H27.13V43.76C36.69,42.26 44,33.98 44,24C44,12.95 35.05,4 24,4Z" />
+    <!-- Crisp white f glyph -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31.79,29.78L32.68,24H27.13V20.26C27.13,18.67 27.9,17.13 30.39,17.13H32.91V12.2C32.91,12.2 30.62,11.81 28.43,11.81C23.86,11.81 20.87,14.58 20.87,19.6V24H15.79V29.78H20.87V43.76C21.89,43.92 22.94,44 24,44C25.06,44 26.11,43.92 27.13,43.76V29.78H31.79Z" />
+</vector>

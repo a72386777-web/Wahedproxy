@@ -1,0 +1,6 @@
+{
+  "name": "ZeXaN Proxy Browser",
+  "description": "Mobile-first proxy-enabled private web browser supporting authenticated SOCKS5 and HTTP proxies, bulk proxy management, and built-in download manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

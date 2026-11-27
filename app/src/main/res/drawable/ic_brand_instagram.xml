@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Instagram rounded gradient backdrop -->
+    <path android:pathData="M14,5H34C38.97,5 43,9.03 43,14V34C43,38.97 38.97,43 34,43H14C9.03,43 5,38.97 5,34V14C5,9.03 9.03,5 14,5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="40"
+                android:endY="8"
+                android:startX="8"
+                android:startY="40"
+                android:type="linear">
+                <item android:color="#FFFD5949" android:offset="0.0" />
+                <item android:color="#FFD6249F" android:offset="0.5" />
+                <item android:color="#FF285AEB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Outer camera rounded frame -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17,11H31C34.31,11 37,13.69 37,17V31C37,34.31 34.31,37 31,37H17C13.69,37 11,34.31 11,31V17C11,13.69 13.69,11 17,11Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2" />
+    <!-- Center camera lens circle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,17.5A6.5,6.5 0 1,1 24,30.5A6.5,6.5 0 1,1 24,17.5Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2" />
+    <!-- Flash dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32.2,14.3A1.7,1.7 0 1,1 32.2,17.7A1.7,1.7 0 1,1 32.2,14.3Z" />
+</vector>

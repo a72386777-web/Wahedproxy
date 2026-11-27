@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Left blue vertical pillar -->
+    <path
+        android:fillColor="#4285F4"
+        android:pathData="M6,15.5V36c0,1.66 1.34,3 3,3h5V22.5L6,16.5Z" />
+    <!-- Right green vertical pillar -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M42,15.5V36c0,1.66 -1.34,3 -3,3h-5V22.5L42,16.5Z" />
+    <!-- Left-to-center red V wing -->
+    <path
+        android:fillColor="#EA4335"
+        android:pathData="M14,22.5V14l10,7.5L34,14v8.5L24,30L14,22.5Z" />
+    <!-- Left top-corner dark red fold -->
+    <path
+        android:fillColor="#C5221F"
+        android:pathData="M6,12.5C6,10.02 8.78,8.56 10.8,10.07L14,12.47V22.5L6,16.5V12.5Z" />
+    <!-- Right top-corner yellow fold -->
+    <path
+        android:fillColor="#FBBC05"
+        android:pathData="M42,12.5C42,10.02 39.22,8.56 37.2,10.07L34,12.47V22.5L42,16.5V12.5Z" />
+</vector>
